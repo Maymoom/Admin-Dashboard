@@ -1,7 +1,7 @@
-# Projeto Web Moderno
+# Admin-Dashboard
 
 **Descrição:**  
-Este é um projeto web moderno, organizado com as melhores práticas de desenvolvimento front-end e integração com ferramentas de build e qualidade de código. Inclui configuração para linting, formatação, controle de versão e suporte a ambientes de desenvolvimento como Gitpod.
+Este é um projeto de Admin Dashboard, organizado com as melhores práticas de desenvolvimento front-end e integração com ferramentas de build e qualidade de código. Inclui configuração para linting, formatação, controle de versão e suporte a ambientes de desenvolvimento como Gitpod.
 
 ---
 
